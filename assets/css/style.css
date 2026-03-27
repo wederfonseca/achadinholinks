@@ -1,0 +1,106 @@
+body{
+  margin:0;
+  font-family:'Montserrat', sans-serif;
+  background:#f5f5f5;
+  text-align:center;
+  color:#1c1c1c;
+}
+
+/* TOPBAR */
+.topbar{
+  background:#ff3b3b;
+  color:#fff;
+  padding:12px;
+  font-weight:700;
+  font-size:14px;
+}
+
+/* CONTAINER */
+.container{
+  max-width:420px;
+  margin:auto;
+  padding:20px 16px 40px;
+}
+
+/* LOGO */
+.logo img{
+  width:110px;
+  border-radius:50%;
+  margin:20px 0;
+  border: 5px solid #1a1a1a
+}
+
+/* TEXTOS */
+h1{
+  font-size:24px;
+  margin-bottom:10px;
+}
+
+.alert{
+  font-weight:800;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  font-size:15px;
+  color:#555;
+  margin-bottom:20px;
+  line-height:1.5;
+}
+
+.section-label{
+  font-size:12px;
+  color:#888;
+  margin:20px 0 10px;
+}
+
+/* BOTÕES */
+.btn{
+  display:block;
+  padding:16px;
+  border-radius:12px;
+  margin-bottom:12px;
+  font-weight:700;
+  text-decoration:none;
+  color:#fff;
+  transition:0.2s;
+}
+
+.btn:active{
+  transform:scale(0.97);
+}
+
+/* CORES */
+.red{background:#ff3b3b;}
+.black{background:#1a1a1a;}
+.pink{background:#ff6b9a;}
+.blue{background:#1f3c88;}
+.purple{background:#6b2bbf;}
+.green{background:#1faa59;}
+
+/* FOOTER */
+.footer-text{
+  margin-top:20px;
+  font-size:14px;
+  color:#666;
+}
+
+/* LOADING */
+.hidden{display:none !important;}
+
+.loading{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+
+.loading-box{
+  background:#fff;
+  padding:20px;
+  border-radius:14px;
+  font-weight:600;
+}
