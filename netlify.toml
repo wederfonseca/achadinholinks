@@ -5,9 +5,3 @@
 [[edge_functions]]
   function = "collect"
   path = "/collect"
-
-# TESTE TEMPORARIO (2026-09-05) -- APAGAR junto com netlify/edge-functions/tg.js.
-# Metade "outro dominio" do experimento do Universal Link. Ver o cabecalho do tg.js.
-[[edge_functions]]
-  function = "tg"
-  path = "/tg"
